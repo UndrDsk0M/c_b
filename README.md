@@ -87,3 +87,7 @@ featurs :
 
 
 more in the way ...
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
